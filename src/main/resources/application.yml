@@ -1,0 +1,21 @@
+spring:
+  application:
+    name: course-ielts
+
+  datasource:
+    url: ${DATASOURCE_URL}
+    username: ${DATASOURCE_USERNAME}
+    password: ${DATASOURCE_PASSWORD}
+
+  jpa:
+    hibernate:
+      ddl-auto: create
+
+frontend:
+  url: ${FRONTEND_URL}
+
+jwt:
+  secret: ${JWT_SECRET}
+  issuer: course-ielts
+  access-exp-minutes: 15
+  refresh-exp-days: 7
